@@ -16,6 +16,8 @@ GameObject:
   - component: {fileID: 517843197355444626}
   - component: {fileID: 894694516238825617}
   - component: {fileID: 8321369741790139192}
+  - component: {fileID: 8829305607964366320}
+  - component: {fileID: 257747138690933396}
   m_Layer: 3
   m_Name: JarDrag
   m_TagString: Respawn
@@ -349,6 +351,38 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   breakParticles: {fileID: 2894347033598683775, guid: 9ec22319d0282c247b4c98a578a65c42, type: 3}
   postureDamage: 65
+--- !u!114 &8829305607964366320
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2997286879328265439}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dedc8ac4a5915d940af24e4855f650be, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  maxHealth: 50
+  currentHealth: 0
+  hitParticle: {fileID: 2894347033598683775, guid: 6a3af486affaefd45aadc23572c3a016, type: 3}
+  deadParticle: {fileID: 2894347033598683775, guid: 9ec22319d0282c247b4c98a578a65c42, type: 3}
+  flashSprite: {fileID: 257747138690933396}
+  fragments: []
+--- !u!114 &257747138690933396
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2997286879328265439}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4afe195f6c2ed434a83ef5332b31e3ef, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  flashMaterial: {fileID: 2100000, guid: b4f9dbab3ac8d364e9b3e9fc20a8bc42, type: 2}
+  sr: {fileID: 150135368547316263}
 --- !u!1 &7094484647331066622
 GameObject:
   m_ObjectHideFlags: 0

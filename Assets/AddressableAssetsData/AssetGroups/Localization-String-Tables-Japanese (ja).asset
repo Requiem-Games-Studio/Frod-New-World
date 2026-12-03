@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: Localization-String-Tables-Japanese (ja)
+  m_EditorClassIdentifier: 
+  m_GroupName: Localization-String-Tables-Japanese (ja)
+  m_GUID: 6e5b879bb4c9ce843be33fee263ec61d
+  m_SerializeEntries:
+  - m_GUID: 2d49f4182229c964da04c33ca3c688c8
+    m_Address: Nikki_ja
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-ja
+    - Preload
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 1
+  m_Settings: {fileID: 11400000, guid: e6642d1d9bc3e92479c6836d4b058fcd, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: 873291f720e55114aa62ce42f0155bd8, type: 2}
+    - {fileID: 11400000, guid: 845eca60fd706fc46b1354d78a22ea56, type: 2}
+    - {fileID: 11400000, guid: add7da0fc56f52a4b8be0e7f9592692b, type: 2}

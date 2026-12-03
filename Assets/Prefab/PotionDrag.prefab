@@ -4902,6 +4902,8 @@ GameObject:
   - component: {fileID: 7657584754976526736}
   - component: {fileID: 5000481548921120137}
   - component: {fileID: 6806761806580235651}
+  - component: {fileID: 1123174698693687974}
+  - component: {fileID: 8662834204020537670}
   m_Layer: 3
   m_Name: PotionDrag
   m_TagString: Respawn
@@ -4918,7 +4920,7 @@ Transform:
   m_GameObject: {fileID: 3170636647334145820}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -549.7145, y: -46.924374, z: 0}
+  m_LocalPosition: {x: -549.682, y: -46.937, z: 0}
   m_LocalScale: {x: 0.867722, y: 0.867722, z: 0.867722}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -5235,6 +5237,38 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   breakParticles: {fileID: 2894347033598683775, guid: 8c85f6b8250fac345b4d857d648200d2, type: 3}
   postureDamage: 65
+--- !u!114 &1123174698693687974
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3170636647334145820}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dedc8ac4a5915d940af24e4855f650be, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  maxHealth: 50
+  currentHealth: 0
+  hitParticle: {fileID: 2894347033598683775, guid: 6a3af486affaefd45aadc23572c3a016, type: 3}
+  deadParticle: {fileID: 2894347033598683775, guid: 71d430a5d01e80d4186d615482a997c0, type: 3}
+  flashSprite: {fileID: 8662834204020537670}
+  fragments: []
+--- !u!114 &8662834204020537670
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3170636647334145820}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4afe195f6c2ed434a83ef5332b31e3ef, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  flashMaterial: {fileID: 2100000, guid: b4f9dbab3ac8d364e9b3e9fc20a8bc42, type: 2}
+  sr: {fileID: 817514443441454198}
 --- !u!1 &8131530090431018743
 GameObject:
   m_ObjectHideFlags: 0

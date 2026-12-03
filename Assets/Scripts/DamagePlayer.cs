@@ -6,6 +6,11 @@ public class DamagePlayer : MonoBehaviour
     bool downAttack;
     public PlayerController controller;
 
+    private void OnEnable()
+    {
+        controller.EndAttack();
+    }
+
     private void OnTriggerEnter2D(Collider2D collision)
     {
         if (collision.CompareTag("Enemy") || collision.CompareTag("Object"))
@@ -44,6 +49,16 @@ public class DamagePlayer : MonoBehaviour
     public void ExitDownAttack()
     {
         downAttack = false;
+    }
+
+    public void EnableCombo()
+    {
+        controller.EnableCombo();
+    }
+
+    public void EndAttack()
+    {
+        controller.EndAttack();
     }
 
 }

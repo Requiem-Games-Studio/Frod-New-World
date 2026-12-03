@@ -9,6 +9,15 @@ public class PlayerController : MonoBehaviour
     public Animator animator,weaponAnim;
     [HideInInspector]
     public Weapon weapon;
+    //ComboWeapon
+    public int comboIndex = 0;
+    public int maxCombo = 3;
+
+    public bool canCombo = false;
+
+    public float comboWindow = 0.5f;
+    private float comboTimer = 0f;
+    //ComboWeapon
     public PlayerStats stats;
     private SpriteRenderer spriteRenderer;
     public Transform espadaPivot; // arrastra aquí tu EspadaPivot en el inspector
@@ -84,6 +93,18 @@ public class PlayerController : MonoBehaviour
 
         if (weaponAnim!=null && !stats.isStaggered)
         {
+            if (isAttacking && canCombo)
+            {
+                comboTimer -= Time.deltaTime;
+
+                if (comboTimer <= 0f)
+                {
+                    canCombo = false;
+                    isAttacking = false;
+                    comboIndex = 0;
+                }
+            }
+
             if (Input.GetMouseButtonDown(0) && !isInteracting) // Click izquierdo
             {
                 if (vertical > 0)
@@ -97,7 +118,7 @@ public class PlayerController : MonoBehaviour
                 }
                 else
                 {
-                    weaponAnim.Play("Attack");
+                    Attack();
                     //detectar si esta siendo presionado
                 }
 
@@ -278,7 +299,49 @@ public class PlayerController : MonoBehaviour
             StartCoroutine(Dodge());
         }
     }
-    
+
+    void Attack()
+    {
+        Debug.Log("Attack");
+        
+        if (!isAttacking)
+        {
+            comboIndex = 0;
+            isAttacking = true;
+
+            weaponAnim.Play("Attack1", 0, 0f);
+            return;
+        }
+
+        if (canCombo)
+        {
+            comboIndex++;
+
+            if (comboIndex >= maxCombo)
+            {
+                comboIndex = 0;
+            }
+
+            weaponAnim.Play("Attack" + (comboIndex + 1), 0, 0f);
+
+            canCombo = false;
+        }
+    }
+    public void EnableCombo()
+    {
+        canCombo = true;
+        comboTimer = comboWindow;
+    }
+
+    public void EndAttack()
+    {
+        if (!canCombo)
+        {
+            isAttacking = false;
+            comboIndex = 0;
+        }
+    }
+
     public void PogoJump()
     {
         // Cancela la velocidad hacia abajo para que el impulso sea limpio

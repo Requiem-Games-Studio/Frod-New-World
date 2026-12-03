@@ -318,6 +318,8 @@ AnimationClip:
       value: {fileID: 8961081266280148315, guid: 8e0c35f4736fbbf47b18b0cbb263fe42, type: 3}
     - time: 0.25
       value: {fileID: 9087897010198349802, guid: 8e0c35f4736fbbf47b18b0cbb263fe42, type: 3}
+    - time: 0.3
+      value: {fileID: -1630324858, guid: 8e0c35f4736fbbf47b18b0cbb263fe42, type: 3}
     - time: 0.33333334
       value: {fileID: 7576383835912973595, guid: 8e0c35f4736fbbf47b18b0cbb263fe42, type: 3}
     - time: 0.43333334
@@ -417,6 +419,7 @@ AnimationClip:
     - {fileID: -1189447808, guid: 8e0c35f4736fbbf47b18b0cbb263fe42, type: 3}
     - {fileID: 8961081266280148315, guid: 8e0c35f4736fbbf47b18b0cbb263fe42, type: 3}
     - {fileID: 9087897010198349802, guid: 8e0c35f4736fbbf47b18b0cbb263fe42, type: 3}
+    - {fileID: -1630324858, guid: 8e0c35f4736fbbf47b18b0cbb263fe42, type: 3}
     - {fileID: 7576383835912973595, guid: 8e0c35f4736fbbf47b18b0cbb263fe42, type: 3}
     - {fileID: -6641266376667341479, guid: 8e0c35f4736fbbf47b18b0cbb263fe42, type: 3}
     - {fileID: -8558172045568575207, guid: 8e0c35f4736fbbf47b18b0cbb263fe42, type: 3}
@@ -885,6 +888,20 @@ AnimationClip:
     messageOptions: 0
   - time: 0.2
     functionName: PlaySound
+    data: 
+    objectReferenceParameter: {fileID: 0}
+    floatParameter: 0
+    intParameter: 0
+    messageOptions: 0
+  - time: 0.35
+    functionName: EnableCombo
+    data: 
+    objectReferenceParameter: {fileID: 0}
+    floatParameter: 0
+    intParameter: 0
+    messageOptions: 0
+  - time: 0.56666666
+    functionName: EndAttack
     data: 
     objectReferenceParameter: {fileID: 0}
     floatParameter: 0

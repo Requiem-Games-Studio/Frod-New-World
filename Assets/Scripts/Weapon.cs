@@ -19,6 +19,8 @@ public class Weapon : MonoBehaviour
     private void OnEnable()
     {
         transform.position = transform.parent.position;
+        transform.rotation = Quaternion.identity;
+        transform.localScale = Vector3.one;
     }
 
     public void SetBlock()

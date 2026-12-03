@@ -161,12 +161,12 @@ TextureImporter:
       name: Niki_1
       rect:
         serializedVersion: 2
-        x: 32
-        y: 880
+        x: 0
+        y: 910
         width: 290
         height: 358
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      alignment: 9
+      pivot: {x: 0.5193771, y: 0.14558914}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -183,12 +183,12 @@ TextureImporter:
       name: Niki_2
       rect:
         serializedVersion: 2
-        x: 415
-        y: 880
+        x: 334
+        y: 939
         width: 243
         height: 325
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      alignment: 9
+      pivot: {x: 0.47444084, y: 0.16693377}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -205,12 +205,12 @@ TextureImporter:
       name: Niki_4
       rect:
         serializedVersion: 2
-        x: 739
-        y: 880
+        x: 582
+        y: 907
         width: 248
         height: 358
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      alignment: 9
+      pivot: {x: 0.47018582, y: 0.15137196}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -227,12 +227,12 @@ TextureImporter:
       name: Niki_5
       rect:
         serializedVersion: 2
-        x: 1080
-        y: 880
-        width: 243
-        height: 325
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+        x: 848
+        y: 909
+        width: 237
+        height: 357
+      alignment: 9
+      pivot: {x: 0.48377702, y: 0.15702312}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -249,12 +249,12 @@ TextureImporter:
       name: Niki_7
       rect:
         serializedVersion: 2
-        x: 1469
-        y: 874
-        width: 248
-        height: 358
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+        x: 1114
+        y: 904
+        width: 242
+        height: 365
+      alignment: 9
+      pivot: {x: 0.48900107, y: 0.15157571}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -271,12 +271,12 @@ TextureImporter:
       name: Niki_8
       rect:
         serializedVersion: 2
-        x: 1810
-        y: 874
-        width: 243
-        height: 325
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+        x: 1380
+        y: 899
+        width: 248
+        height: 364
+      alignment: 9
+      pivot: {x: 0.5035775, y: 0.15386862}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -293,12 +293,12 @@ TextureImporter:
       name: Niki_10
       rect:
         serializedVersion: 2
-        x: 74
-        y: 475
+        x: 7
+        y: 502
         width: 248
-        height: 358
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+        height: 364
+      alignment: 9
+      pivot: {x: 0.459453, y: 0.15386862}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -315,12 +315,12 @@ TextureImporter:
       name: Niki_11
       rect:
         serializedVersion: 2
-        x: 415
-        y: 475
-        width: 243
-        height: 325
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+        x: 312
+        y: 492
+        width: 237
+        height: 357
+      alignment: 9
+      pivot: {x: 0.46381053, y: 0.15785144}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -337,12 +337,12 @@ TextureImporter:
       name: Niki_13
       rect:
         serializedVersion: 2
-        x: 766
-        y: 469
-        width: 248
-        height: 358
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+        x: 577
+        y: 487
+        width: 246
+        height: 327
+      alignment: 9
+      pivot: {x: 0.48557287, y: 0.17258875}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -359,12 +359,12 @@ TextureImporter:
       name: Niki_14
       rect:
         serializedVersion: 2
-        x: 1107
-        y: 469
-        width: 243
-        height: 325
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+        x: 546
+        y: 41
+        width: 285
+        height: 357
+      alignment: 9
+      pivot: {x: 0.52547264, y: 0.16402662}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
